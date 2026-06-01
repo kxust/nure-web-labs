@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Волонтерство - AnimALL</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+    <div>
+        <h1>Долучайтесь до порятунку</h1>
+        
+        <ul class="nav-menu">
+            <li><a href="index.html">ГОЛОВНА</a></li>
+            <li><a href="about.html">ПРО НАС</a></li>
+            <li><a href="programs.html">ПРОГРАМИ</a></li>
+            <li><a href="volunteering.html">ВОЛОНТЕРСТВО</a></li>
+        </ul>
+        <hr>
+
+        <div class="float-left">
+            <p class="intro-text">Вітаємо на сторінці волонтерства! Ваша участь є надзвичайно важливою. Ознайомтеся з доступними напрямками допомоги.</p>
+        </div>
+
+        <table border="1" cellpadding="10" cellspacing="0">
+            <caption>Напрямки опіки та волонтерської допомоги</caption>
+            <thead>
+                <tr>
+                    <th>Назва напрямку</th>
+                    <th>Опис діяльності</th>
+                    <th>Необхідні ресурси</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Опіка над тваринами</td>
+                    <td>Соціалізація, вигул собак та ігри з котиками у притулку.</td>
+                    <td>Вільний час, любов до тварин</td>
+                </tr>
+                <tr>
+                    <td>Автоволонтерство</td>
+                    <td>Транспортування тварин до ветеринарної клініки або в нові родини.</td>
+                    <td>Власний транспорт, паливо</td>
+                </tr>
+                <tr>
+                    <td>Інформаційна підтримка</td>
+                    <td>Допомога у веденні соцмереж, написання текстів, фотозйомка.</td>
+                    <td>Доступ до інтернету, креативність</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <th colspan="3">Підсумок: Будь-який ваш внесок — це великий крок до порятунку життів!</th>
+                </tr>
+            </tfoot>
+        </table>
+
+        <br>
+
+        <h2>Анкета волонтера</h2>
+        <form id="volunteerForm" action="#" method="POST">
+            
+            <fieldset>
+                <legend>Контактна інформація</legend>
+                <label>Ваше ім'я: <input type="text" id="userName" name="userName" required></label>
+                <label>Секретне слово: <input type="password" name="secretWord" required></label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Деталі вашої участі</legend>
+                
+                <p><strong>Оберіть основний тип допомоги:</strong><br><br>
+                    <label><input type="radio" name="participationType" value="physical"> Фізична допомога у притулку</label><br>
+                    <label><input type="radio" name="participationType" value="remote"> Віддалена (інформаційна) допомога</label><br>
+                    <label><input type="radio" name="participationType" value="foster"> Перетримка тварин вдома</label>
+                </p>
+
+                <p><strong>Ваші додаткові навички:</strong><br><br>
+                    <label><input type="checkbox" name="skills" value="photo"> Вмію фотографувати / монтувати відео</label><br>
+                    <label><input type="checkbox" name="skills" value="vet"> Маю базові знання з ветеринарії</label><br>
+                    <label><input type="checkbox" name="skills" value="smm"> Досвід у просуванні в соцмережах (SMM)</label>
+                </p>
+
+                <label>Оберіть ваш регіон:<br>
+                    <select name="region">
+                        <option value="kharkiv">Харків та область</option>
+                        <option value="kyiv">Київ та область</option>
+                        <option value="lviv">Львів та область</option>
+                        <option value="other">Інший регіон</option>
+                    </select>
+                </label>
+
+                <label>Розкажіть трохи про себе:<br>
+                    <textarea name="comment" rows="5" placeholder="Напишіть, чому ви хочете допомагати тваринам..."></textarea>
+                </label>
+            </fieldset>
+            
+            <button type="submit">Відправити заявку</button>
+            
+            <div id="successMessage" style="color: #041E42; text-align: center; font-weight: bold; margin-top: 20px; font-size: 18px;"></div>
+        </form>
+    </div>
+
+    <footer id="footer">
+        <p>&copy; 2026 Міжнародний благодійний фонд "AnimALL". Всі права захищено.</p>
+    </footer>
+
+    <!-- Підключення зовнішнього файлу JavaScript -->
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap');
+
+* { font-family: 'Montserrat', Arial, sans-serif; color: #333333; box-sizing: border-box; }
+
+body { background-color: #eef2f5; background-image: url('https://www.transparenttextures.com/patterns/cubes.png'); background-attachment: fixed; margin: 0; padding: 40px 20px; display: flex; flex-direction: column; align-items: center; }
+
+body > div { background: #ffffff; max-width: 800px; width: 100%; padding: 40px; border-radius: 12px; box-shadow: 0 10px 30px rgba(4, 30, 66, 0.1); }
+
+h1, h2, h3 { color: #041E42; text-transform: uppercase; letter-spacing: 1.5px; margin-top: 30px; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2); }
+h1 { text-align: center; margin-bottom: 20px; }
+h2, h3 { text-align: left; }
+
+p { text-align: justify; text-indent: 20px; line-height: 1.8; }
+
+ul.nav-menu { list-style: none; padding: 0; display: flex; gap: 15px; background: #041E42; border-radius: 8px; padding: 15px 20px; flex-wrap: wrap; }
+ul.nav-menu li a { color: #FFFFFF; text-decoration: none; font-weight: 600; transition: 0.3s ease; }
+ul.nav-menu li a:hover { color: #FFC107; text-shadow: 0px 0px 8px rgba(255,193,7,0.5); }
+
+a:link { color: #041E42; text-decoration: none; font-weight: bold; }
+a:visited { color: #5a2c82; }
+a:hover { color: #FFC107; }
+
+.cta-btn { display: inline-block; background-color: #FFC107; color: #041E42 !important; padding: 12px 25px; border-radius: 50px; text-align: center; margin: 15px 0; transition: 0.3s; box-shadow: 0 4px 10px rgba(255, 193, 7, 0.3); }
+.cta-btn:hover { background-color: #ffca28; transform: translateY(-2px); }
+
+img { border: 3px solid #041E42; opacity: 0.9; border-radius: 8px; transition: 0.3s; }
+img:hover { opacity: 1; box-shadow: 0 5px 15px rgba(0,0,0,0.15); }
+
+ul.content-list { margin-left: 20px; line-height: 1.8; }
+
+#footer { background-color: #041E42; color: #FFFFFF; text-align: center; padding: 20px; margin-top: 40px; border-radius: 12px; width: 100%; max-width: 800px; }
+#footer p { color: #FFFFFF; text-indent: 0; text-align: center; margin: 0; }
+
+/* --- Стилі для таблиці --- */
+table { width: 100%; border-collapse: collapse; border: 2px solid #041E42; margin: 25px 0; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
+th { background-color: #041E42; color: #FFC107; padding: 15px; text-transform: uppercase; letter-spacing: 1px; }
+td { border: 1px solid #eaeaea; padding: 15px; }
+tr:nth-child(even) { background-color: #f9fbfd; }
+
+/* --- Стилі для форми --- */
+fieldset { border: 2px solid #e0e0e0; border-radius: 8px; padding: 25px; margin-bottom: 25px; background-color: #fcfcfc; clear: both; }
+legend { background: #041E42; color: #FFC107; padding: 8px 20px; border-radius: 20px; font-weight: bold; }
+
+input[type="text"], input[type="password"], select, textarea { width: 100%; padding: 12px; margin-top: 8px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 6px; font-family: 'Montserrat', sans-serif; }
+button[type="submit"] { background-color: #041E42; color: #FFC107; border: none; padding: 15px 35px; border-radius: 30px; font-size: 16px; font-weight: bold; cursor: pointer; transition: 0.3s; box-shadow: 0 4px 10px rgba(4, 30, 66, 0.3); display: block; margin: 0 auto; }
+button[type="submit"]:hover { background-color: #0a2d5e; transform: translateY(-2px); }
+
+p.intro-text {
+    font-size: 1.1em;
+    text-indent: 25px;
+    line-height: 1.6;
+    color: #041E42;
+}
+
+div.float-left {
+    width: 100%; 
+    max-width: 700px; 
+    padding: 15px;
+    border: 5px solid white;
+    margin: 10px auto 25px auto; 
+    background-color: #FFC107;
+    border-radius: 8px;
+    box-sizing: border-box; 
+}
